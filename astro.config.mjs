@@ -5,6 +5,7 @@ import { unified } from '@astrojs/markdown-remark';
 import rehypeExternalLinks from 'rehype-external-links';
 import rehypeSanitize, { defaultSchema } from 'rehype-sanitize';
 import remarkMermaid from './src/plugins/remark-mermaid.mjs';
+import rehypeTableWrap from './src/plugins/rehype-table-wrap.mjs';
 
 const sanitizeOptions = {
   ...defaultSchema,
@@ -54,6 +55,7 @@ export default defineConfig({
           rehypeExternalLinks,
           { target: '_blank', rel: ['noopener', 'noreferrer'] },
         ],
+        rehypeTableWrap,
       ],
     }),
     syntaxHighlight: 'shiki',
