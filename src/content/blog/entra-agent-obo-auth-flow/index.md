@@ -1,7 +1,7 @@
 ---
 title: "Microsoft Entra Agent On-Behalf-Of Flow: Keyless Delegation Across Azure Functions and MCP"
 description: "Implement Microsoft Entra agent identity blueprints and two-hop OBO token exchange across Azure Functions, MCP, and Microsoft Foundry with keyless Easy Auth and zero secrets."
-pubDate: 2026-11-30
+pubDate: 2026-12-02
 tags: [entra, identity, oauth, azure-functions, microsoft-graph, python, security]
 heroImage: "./cover.png"
 draft: false
