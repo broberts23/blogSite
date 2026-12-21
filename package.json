@@ -12,21 +12,18 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.0",
-    "@astrojs/rss": "^4.0.14",
-    "@astrojs/sitemap": "^3.6.0",
-    "@fontsource/geist-mono": "^5.3.0",
-    "@fontsource/sora": "^5.3.0",
-    "astro": "^7.4.7",
-    "js-yaml": "^4.1.0",
-    "mermaid": "^12.2.0",
-    "pagefind": "^1.4.0",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/geist-mono": "^5.3.1",
+    "@fontsource/sora": "^5.3.1",
+    "astro": "^7.5.3",
+    "js-yaml": "^5.6.1",
+    "mermaid": "^13.0.0",
+    "pagefind": "^1.6.0",
     "rehype-external-links": "^3.0.0",
     "rehype-sanitize": "^6.0.0",
-    "threejs-components": "^0.0.19"
-  },
-  "devDependencies": {
-    "@types/js-yaml": "^4.0.9"
+    "threejs-components": "^0.0.30"
   },
   "allowScripts": {
     "esbuild": true
@@ -38,6 +35,7 @@
     "devalue": "5.9.4",
     "katex": "0.18.10",
     "sharp": "0.35.5",
-    "dompurify": "3.4.17"
+    "dompurify": "3.5.2",
+    "css-what": "8.1.0"
   }
 }

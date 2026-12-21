@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import yaml from 'js-yaml';
+import { load } from 'js-yaml';
 
 export interface Certification {
   name: string;
@@ -54,7 +54,7 @@ export function compareForDisplay(a: Certification, b: Certification): number {
 export function loadCertifications(): Certification[] {
   const file = path.join(process.cwd(), 'src/data/certifications.yaml');
   const raw = fs.readFileSync(file, 'utf8');
-  const data = yaml.load(raw);
+  const data = load(raw);
   if (!Array.isArray(data)) return [];
   return (data as Certification[]).map((cert) => ({
     ...cert,
